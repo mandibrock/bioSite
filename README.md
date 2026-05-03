@@ -2,5 +2,5 @@
 
 ## Contributors
 
-- Your Instructor's Name
+- Adam Bailey
 - Amanda Brock
